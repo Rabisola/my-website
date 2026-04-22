@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY COMPANY | Digital Growth Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+        <p>Launching experience</p>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <a class="brand" href="#home">MY COMPANY</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">◐</button>
+            <button class="btn ghost" data-modal="authModal">Login</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-content" data-aos="fade-up">
+                <p class="eyebrow">Orange energy. Blue trust. Real growth.</p>
+                <h1>Build smarter digital products with <span>MY COMPANY</span></h1>
+                <p class="hero-copy">A modern growth studio for strategy, websites, automation, analytics, and product experiences that feel fast, clear, and premium.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#services">Explore Services</a>
+                    <button class="btn glass" data-modal="demoModal">Watch Demo</button>
+                </div>
+            </div>
+            <div class="hero-panel glass-card" data-aos="zoom-in" data-aos-delay="150">
+                <div class="status-row">
+                    <span>Live Analytics</span>
+                    <strong>+42%</strong>
+                </div>
+                <div class="metric-grid">
+                    <div>
+                        <small>Leads</small>
+                        <strong>18.4K</strong>
+                    </div>
+                    <div>
+                        <small>Revenue</small>
+                        <strong>$92K</strong>
+                    </div>
+                    <div>
+                        <small>Speed</small>
+                        <strong>98%</strong>
+                    </div>
+                </div>
+                <div class="pulse-chart">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="image-frame" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=80" alt="Modern workspace">
+            </div>
+            <div class="section-copy" data-aos="fade-left">
+                <p class="eyebrow">About us</p>
+                <h2>We combine design, development, and analytics into one sharp workflow.</h2>
+                <p>Our team creates professional websites, dashboards, brand systems, and business tools that are beautiful on the surface and practical underneath.</p>
+                <div class="stat-strip">
+                    <div><strong>120+</strong><span>Projects</span></div>
+                    <div><strong>4.9</strong><span>Rating</span></div>
+                    <div><strong>24/7</strong><span>Support</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services section" id="services">
+            <div class="section-head" data-aos="fade-up">
+                <p class="eyebrow">Services</p>
+                <h2>Search and explore what we can build.</h2>
+                <input class="search-box" id="serviceSearch" type="search" placeholder="Search services...">
+            </div>
+            <div class="card-grid" id="serviceGrid">
+                <article class="service-card glass-card" data-name="website design" data-aos="fade-up">
+                    <span>01</span>
+                    <h3>Website Design</h3>
+                    <p>Responsive websites with elegant UI, fast loading, and smooth user journeys.</p>
+                    <button class="text-btn" data-modal="serviceModal">View details</button>
+                </article>
+                <article class="service-card glass-card" data-name="dashboard analytics" data-aos="fade-up" data-aos-delay="80">
+                    <span>02</span>
+                    <h3>Dashboard Analytics</h3>
+                    <p>Visual dashboards that help you understand customers, sales, and operations.</p>
+                    <button class="text-btn" data-modal="serviceModal">View details</button>
+                </article>
+                <article class="service-card glass-card" data-name="automation ai" data-aos="fade-up" data-aos-delay="160">
+                    <span>03</span>
+                    <h3>Automation & AI</h3>
+                    <p>Smart workflows that reduce manual work and improve business speed.</p>
+                    <button class="text-btn" data-modal="serviceModal">View details</button>
+                </article>
+                <article class="service-card glass-card" data-name="branding strategy" data-aos="fade-up" data-aos-delay="240">
+                    <span>04</span>
+                    <h3>Brand Strategy</h3>
+                    <p>Strong identity systems with memorable colors, layouts, and messaging.</p>
+                    <button class="text-btn" data-modal="serviceModal">View details</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="dashboard section" id="dashboard">
+            <div class="section-head" data-aos="fade-up">
+                <p class="eyebrow">Dashboard</p>
+                <h2>Dummy analytics powered by Chart.js and live API data.</h2>
+            </div>
+            <div class="dashboard-grid">
+                <div class="chart-card glass-card" data-aos="fade-right">
+                    <canvas id="growthChart"></canvas>
+                </div>
+                <div class="api-card glass-card" data-aos="fade-left">
+                    <h3>API Updates</h3>
+                    <div id="apiPosts" class="api-posts"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials section" id="testimonials">
+            <div class="section-head" data-aos="fade-up">
+                <p class="eyebrow">Testimonials</p>
+                <h2>What clients say.</h2>
+            </div>
+            <div class="testimonial glass-card" data-aos="zoom-in">
+                <p id="testimonialText"></p>
+                <strong id="testimonialName"></strong>
+                <div class="carousel-controls">
+                    <button class="icon-btn" id="prevTestimonial" aria-label="Previous testimonial">‹</button>
+                    <button class="icon-btn" id="nextTestimonial" aria-label="Next testimonial">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-copy" data-aos="fade-right">
+                <p class="eyebrow">Contact</p>
+                <h2>Tell us what you want to build next.</h2>
+                <p>Fill the form and the page will validate your details before submitting.</p>
+            </div>
+            <form class="contact-form glass-card" id="contactForm" data-aos="fade-left" novalidate>
+                <label>Name<input type="text" id="name" placeholder="Your name"></label>
+                <label>Email<input type="email" id="email" placeholder="you@example.com"></label>
+                <label>Message<textarea id="message" rows="5" placeholder="Your message"></textarea></label>
+                <p class="form-status" id="formStatus"></p>
+                <button class="btn primary" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <strong>MY COMPANY</strong>
+        <p>Modern websites, dashboards, automation, and digital growth.</p>
+        <div class="socials">
+            <a href="#">LinkedIn</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <div class="modal" id="demoModal">
+        <div class="modal-box glass-card">
+            <button class="close-modal" aria-label="Close modal">×</button>
+            <h2>Product Demo</h2>
+            <p>This frontend demo shows animated sections, dynamic content, theme switching, Chart.js analytics, and real API fetching.</p>
+            <button class="btn primary close-action">Got it</button>
+        </div>
+    </div>
+
+    <div class="modal" id="serviceModal">
+        <div class="modal-box glass-card">
+            <button class="close-modal" aria-label="Close modal">×</button>
+            <h2>Service Details</h2>
+            <p>Every service includes planning, design, development, testing, responsive optimization, and launch support.</p>
+            <button class="btn primary close-action">Close</button>
+        </div>
+    </div>
+
+    <div class="modal" id="authModal">
+        <div class="modal-box glass-card auth-box">
+            <button class="close-modal" aria-label="Close modal">×</button>
+            <h2>Welcome Back</h2>
+            <div class="auth-tabs">
+                <button class="active" id="loginTab">Login</button>
+                <button id="signupTab">Signup</button>
+            </div>
+            <form class="auth-form">
+                <input type="email" placeholder="Email address">
+                <input type="password" placeholder="Password">
+                <button class="btn primary" type="button" id="authButton">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
